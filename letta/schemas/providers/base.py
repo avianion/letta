@@ -180,6 +180,7 @@ class Provider(ProviderBase):
         # Import here to avoid circular imports
         from letta.schemas.providers import (
             AnthropicProvider,
+            AvianProvider,
             AzureProvider,
             BedrockProvider,
             CerebrasProvider,
@@ -206,6 +207,8 @@ class Provider(ProviderBase):
             self.base_url = None
 
         match self.provider_type:
+            case ProviderType.avian:
+                return AvianProvider(**self.model_dump(exclude_none=True))
             case ProviderType.letta:
                 return LettaProvider(**self.model_dump(exclude_none=True))
             case ProviderType.openai:

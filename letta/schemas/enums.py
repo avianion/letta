@@ -52,6 +52,7 @@ class PrimitiveType(str, Enum):
 
 class ProviderType(str, Enum):
     anthropic = "anthropic"
+    avian = "avian"
     azure = "azure"
     bedrock = "bedrock"
     cerebras = "cerebras"

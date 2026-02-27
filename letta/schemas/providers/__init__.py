@@ -1,6 +1,7 @@
 # Provider base classes and utilities
 # Provider implementations
 from .anthropic import AnthropicProvider
+from .avian import AvianProvider
 from .azure import AzureProvider
 from .base import Provider, ProviderBase, ProviderCheck, ProviderCreate, ProviderUpdate
 from .bedrock import BedrockProvider
@@ -25,6 +26,7 @@ from .zai import ZAIProvider
 
 __all__ = [
     "AnthropicProvider",
+    "AvianProvider",
     "AzureProvider",
     "BedrockProvider",
     "CerebrasProvider",

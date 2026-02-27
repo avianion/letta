@@ -124,6 +124,9 @@ class ModelSettings(BaseSettings):
     # the "model wrapper" is responsible for prompt formatting and function calling parsing
     default_prompt_formatter: str = DEFAULT_WRAPPER_NAME
 
+    # avian
+    avian_api_key: Optional[str] = None
+
     # openai
     openai_api_key: Optional[str] = None
     openai_api_base: str = Field(

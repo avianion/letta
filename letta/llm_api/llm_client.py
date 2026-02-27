@@ -30,6 +30,13 @@ class LLMClient:
             ValueError: If the model endpoint type is not supported
         """
         match provider_type:
+            case ProviderType.avian:
+                from letta.llm_api.avian_client import AvianClient
+
+                return AvianClient(
+                    put_inner_thoughts_first=put_inner_thoughts_first,
+                    actor=actor,
+                )
             case ProviderType.google_ai:
                 from letta.llm_api.google_ai_client import GoogleAIClient
 
